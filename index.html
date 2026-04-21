@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Password Generator</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+        <div class="title">
+            <h1>12 Digit Password Generator</h1>
+        </div>
+        <div class="description">
+            Lorem ipsum dolor sit amet consectetur adipisicing elit. Temporibus labore, velit perspiciatis atque sit impedit neque quas sapiente. Officia, reprehenderit.
+        </div>
+        <div class="main">
+            <div class="left-checks">
+
+                <label for="lowerCase">
+                <input type="checkbox" id="lowerCase" name="contain">
+                Lower Case </label>
+
+                <label for="upperCase">
+                <input type="checkbox" id="upperCase" name="contain">
+                Upper Case </label>
+                
+                <label for="numbers">
+                <input type="checkbox" id="numbers" name="contain">
+                Numbers </label>
+                
+                <label for="symbols">
+                <input type="checkbox" id="symbols" name="contain">
+                Symbols </label>
+
+                <button type="button" onclick="gen()">Generate</button>
+                
+            </div>
+
+            <div class="right-generator">
+                <label for="output"></label>
+                <input type="text" name="result" id="output" value="2" readonly>
+                <p>(Here is your password)</p>
+            </div>
+        </div>
+    </div>
+    
+    <script src="script.js"></script>
+</body>
+</html>
